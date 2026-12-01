@@ -23,6 +23,7 @@ If *neither* of these is the case, you might be able to use some combination of 
 * [MiSTer Addons](https://misteraddons.com/)
 * [MobyGames](https://www.mobygames.com/)
 * [PlayStation Datacenter](https://psxdatacenter.com/)
+* [PSX PAL Database](https://www.psxpaldb.com/)
 * [Redump](http://redump.org/)
 * [Redump Wiki](http://wiki.redump.org/)
 * [ScreenScraper](https://www.screenscraper.fr/)
